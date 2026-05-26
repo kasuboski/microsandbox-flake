@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1779560665,
+        "narHash": "sha256-tpyBcxPpcQb8ukyNF7DoCwfSY3VPsxHoYwj00Cayv5o=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "64c08a7ca051951c8eae34e3e3cb1e202fe36786",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "src": "src"
+      }
+    },
+    "src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1778708979,
+        "narHash": "sha256-Shc9HBiV/W4Gp1x8y5sPTdcYI6gVaQwM4iuzAsxtLvk=",
+        "owner": "superradcompany",
+        "repo": "microsandbox",
+        "rev": "8263a391ad4d664a21c1921c0edeb1dbeb68332e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "superradcompany",
+        "ref": "v0.4.6",
+        "repo": "microsandbox",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
