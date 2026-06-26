@@ -142,6 +142,14 @@
               pkgs.darwin.sigtool
             ];
 
+            # libcap-ng is linked transitively by a -sys crate (Linux capabilities).
+            # The upstream justfile lists libcap-ng-dev as a build dep. nixpkgs
+            # renamed the attribute `libcap-ng` -> `libcap_ng`; it still provides
+            # libcap-ng.so, which the linker (-lcap-ng) expects.
+            buildInputs = pkgs.lib.optionals pkgs.stdenv.isLinux [
+              pkgs.libcap_ng
+            ];
+
             # Only build the CLI binary, not the entire workspace.
             cargoBuildFlags = [ "-p" "microsandbox-cli" ];
 
